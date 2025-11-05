@@ -1,0 +1,22 @@
+﻿<Window x:Class="jegyvasarlo.vasarlas"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:jegyvasarlo"
+        mc:Ignorable="d"
+        Title="vasarlas" Height="400" Width="300">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Sikeresen megvetted a jegyet!" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="20"/>
+
+        <Button Grid.Row="1" Content="Előző vásárlók betöltése" Width="150" Height="30" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,20,0,0" Click="Button_Click"/>
+
+        <ListBox Grid.Row="2" x:Name="elotteiekListBox" Margin="10"/>
+    </Grid>
+</Window>

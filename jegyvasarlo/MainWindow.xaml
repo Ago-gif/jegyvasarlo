@@ -1,0 +1,56 @@
+﻿<Window x:Class="jegyvasarlo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:jegyvasarlo"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="400">
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+
+
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Név:"></TextBlock>
+            <TextBox x:Name="nevbox" Width="300"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Margin="0,10,0,0">
+            <TextBlock Text="E-mail cím:"></TextBlock>
+            <TextBox x:Name="emailbox" Width="300"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Margin="0,10,0,0">
+            <TextBlock Text="Előadás:"></TextBlock>
+            <ComboBox x:Name="eloadasbox" Width="300">
+                <ComboBoxItem Content="Hamlet"/>
+                <ComboBoxItem Content="Macskák"/>
+                <ComboBoxItem Content="Rómeó és Júlia"/>
+            </ComboBox>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Margin="0,10,0,0">
+            <TextBlock Text="Jegyek száma:"></TextBlock>
+            <TextBox x:Name="jegyekbox" Width="300"/>
+        </StackPanel>
+
+        
+        <Button x:Name="szamitas"  Grid.Row="4" Width="100" Height="20" Margin="0,20,0,0" Content="Számítás" HorizontalAlignment="Left" Click="szamitas_Click"/>
+        <Button x:Name="vasarlas"  Grid.Row="4"  Width="100" Height="20" Margin="120,20,0,0" Content="Vásárlás" HorizontalAlignment="Right" Click="vasarlas_Click"/>
+
+        <StackPanel Grid.Row="5" Margin="0,20,0,0">
+            <TextBlock Text="Összeg:"/>
+            <TextBlock x:Name="osszegtext" Text="0 Ft"/>
+        </StackPanel>
+        
+    </Grid>
+</Window>
